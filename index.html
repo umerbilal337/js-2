@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Use of if and else</h1>
+    <script>
+        let age = 2;
+        if (age >= 18) {
+            console.log("YES, you are greater than 18")
+        }
+        else {
+            console.log("You are less than 18")
+        }
+
+        let grade = "C";
+        if (grade == "A") {
+            console.log("Congratulations");
+        }
+        else if (grade == "B") {
+            console.log("Good");
+        }
+        else if (grade == "C") {
+            console.log("Normal");
+        }
+        else if (grade == "D") {
+            console.log("Bad");
+        }
+        else {
+            console.log("Very Bad");
+        }
+
+
+        let weight = "70"
+        let height = "1.89"
+        let bmi = weight / height ** 2
+
+        if (bmi <= 24) {
+            console.log("Normal weight");
+        }
+        else {
+            console.log("You are overweight")
+        }
+        // Loops
+        for(let i=0;i<=10;i++){
+            console.log(i)
+        }
+
+        for(i=100;i>=0;i--){
+            console.log(i)
+        }
+      for(i=0;i<=100;i=i+2){
+        console.log(i)
+      }
+            // prompt
+      let name=prompt("Enter your Name")
+        console.log(name)
+
+      let frndage=prompt("Enter your Friend Age")
+        console.log(frndage)
+
+        frndage = Number (frndage);
+        console.log(typeof frndage)
+      
+    </script>
+</body>
+
+</html>
